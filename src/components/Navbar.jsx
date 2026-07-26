@@ -60,7 +60,7 @@ export default function Navbar() {
             }}
             className="text-lg font-bold text-slate-900 hover:text-slate-700 transition-colors duration-200"
           >
-            Portfolio
+            Suma Nunna
           </a>
 
           {/* Desktop Navigation */}
